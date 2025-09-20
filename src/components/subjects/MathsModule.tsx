@@ -29,7 +29,8 @@ const InteractiveModule = ({ gameType, onComplete }: { gameType: string; onCompl
   let src = '';
   switch (gameType) {
     case 'maths-basic-algebra':
-      src = 'https://phet.colorado.edu/sims/html/graphing-lines/latest/graphing-lines_en.html';
+      src = 'https://sujithakc24mcr111.github.io/games/algebra.html';
+      //src = 'https://phet.colorado.edu/sims/html/graphing-lines/latest/graphing-lines_en.html';
       break;
     case 'maths-geometry':
       src = 'https://phet.colorado.edu/sims/html/area-builder/latest/area-builder_en.html';

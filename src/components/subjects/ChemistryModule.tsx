@@ -29,12 +29,12 @@ const InteractiveModule = ({ gameType, onComplete }: { gameType: string; onCompl
   let src = '';
   switch (gameType) {
     case 'chemistry-basic-chemistry':
-      // src = 'https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_en.html';
-      src = 'https://sujithakc24mcr111.github.io/games/Chemistry1.html';
+       src = 'https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_en.html';
+      //src = 'https://sujithakc24mcr111.github.io/games/Chemistry1.html';
       break;
     case 'chemistry-chemical-reactions':
-      // src = 'https://phet.colorado.edu/sims/html/balancing-chemical-equations/latest/balancing-chemical-equations_en.html';
-      src = 'https://sujithakc24mcr111.github.io/games/Chemistry2.html';
+      src = 'https://phet.colorado.edu/sims/html/balancing-chemical-equations/latest/balancing-chemical-equations_en.html';
+      //src = 'https://sujithakc24mcr111.github.io/games/Chemistry2.html';
       break;
     case 'chemistry-periodic-table':
       src = 'https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_en.html';

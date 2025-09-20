@@ -35,7 +35,7 @@ const InteractiveModule = ({ gameType, onComplete }: { gameType: string; onCompl
       src = 'https://phet.colorado.edu/sims/html/greenhouse-effect/latest/greenhouse-effect_en.html';
       break;
     case 'biology-ecosystems':
-      src = 'https://www.geoguessr.com/seterra/en/vgp/3013';
+      src = 'https://sujithakc24mcr111.github.io/games/ecosystem.html';
       break;
     default:
       return (

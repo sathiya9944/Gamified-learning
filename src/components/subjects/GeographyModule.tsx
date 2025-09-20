@@ -29,7 +29,7 @@ const InteractiveModule = ({ gameType, onComplete }: { gameType: string; onCompl
   let src = '';
   switch (gameType) {
     case 'geography-world-geography':
-      src = 'https://www.geoguessr.com/seterra/en/vgp/3003';
+      src = 'https://sujithakc24mcr111.github.io/games/world_geography.html';
       break;
     case 'geography-climate':
       src = 'https://phet.colorado.edu/sims/html/greenhouse-effect/latest/greenhouse-effect_en.html';
